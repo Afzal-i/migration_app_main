@@ -1,0 +1,10 @@
+{
+  "name": "zendesk-migration-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zendesk-to-Zendesk migration UI and backend starter",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
